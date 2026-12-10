@@ -11,11 +11,9 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <picture className="hero__bg">
-          <source media="(max-width: 700px)" srcSet="/images/vicki-taylor-kitchen-1200.webp" />
-          <img src="/images/vicki-taylor-kitchen.webp" alt="Vicki Taylor, professional home organizer, in a bright, organized white kitchen"
-            width="2061" height="763" fetchpriority="high" />
-        </picture>
+        <div className="hero__bg">
+          <Photo src={img.kitchenMarble} alt="Bright, beautifully organized white kitchen with marble counters and a large island" w={2000} h={900} sizes="100vw" eager />
+        </div>
         <div className="container hero__inner">
           <div className="hero__copy">
             <h1>A calm, organized home, built around your life.</h1>
@@ -61,7 +59,7 @@ export default function Home() {
       <section className="section feature">
         <div className="container feature__grid">
           <Reveal className="feature__img">
-            <Photo src={img.kitchenMarble} alt="Bright kitchen with marble counters and white cabinets, fully set up" w={900} h={700} />
+            <Photo src={img.movingBoxes} alt="Couple carrying moving boxes into their new home" w={900} h={700} />
             <span className="feature__tag"><Icon name="box" /> New service</span>
           </Reveal>
           <Reveal className="feature__copy" delay={120}>
