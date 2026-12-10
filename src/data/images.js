@@ -11,6 +11,8 @@ export const img = {
   livingBright: u('photo-1600210491892-03d54c0aaf87'),
   livingWindow: u('photo-1583847268964-b28dc8f51f92'),
   kitchenIsland: u('photo-1638886043487-72d203fa66b6'),
+  kitchenGreen: u('photo-1652918320907-f9ec8623ab30'),
+  kitchenFarmhouse: u('photo-1628797285815-453c1d0d21e3'),
   kitchenMarble: u('photo-1683629357963-adf2b1fa9ad9'),
   pantryWhite: u('photo-1668911491507-be365acf69ee'),
   pantryJars: u('photo-1645567454567-901dc409551b'),
