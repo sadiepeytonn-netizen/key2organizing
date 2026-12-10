@@ -155,7 +155,7 @@ export function PuzzleSteps() {
 
 export function AreasStrip() {
   return (
-    <section className="section section--sage" aria-labelledby="areas-title">
+    <section className="section section--lavender" aria-labelledby="areas-title">
       <div className="container areas-strip">
         <div>
           <p className="eyebrow">Where Vicki works</p>

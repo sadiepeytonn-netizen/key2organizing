@@ -76,7 +76,7 @@ export default function Home() {
 
       <PuzzleSteps />
 
-      <section className="section section--cream meet">
+      <section className="section section--sage meet">
         <div className="container meet__grid">
           <Reveal className="meet__img">
             <img src="/images/vicki-taylor-portrait.webp" alt="Vicki Taylor, owner of Key 2 Organizing, wearing a purple jacket and a gold key necklace" width="720" height="723" loading="lazy" />
