@@ -9,7 +9,7 @@ export const services = [
     icon: 'kitchen',
     image: img.farmhouseKitchen,
     alt: 'Sunlit farmhouse kitchen with blue-gray cabinets, wood beams, a marble island, lemons and white hydrangeas',
-    gallery: [img.kitchenFarmBlue, img.pantryWhite],
+    gallery: [img.walkInPantry, img.kitchenFarmBlue],
     package: 'Kitchen & Pantry Makeover',
     packageHours: 'Standard package: 12 hours',
     typical: [['Kitchen', '6–12 hours'], ['Pantry only', '2–6 hours']],

@@ -39,7 +39,7 @@ export default function Home() {
             </ul>
           </Reveal>
           <Reveal className="intro__photos" delay={120}>
-            <Photo src={img.pantryWhite} alt="Organized white pantry shelves with matching containers" w={700} h={860} className="intro__p1" sizes="(max-width: 900px) 60vw, 30vw" />
+            <Photo src={img.walkInPantry} alt="Organized walk-in pantry with wood shelves, woven baskets and labeled glass jars" w={700} h={860} className="intro__p1" sizes="(max-width: 900px) 60vw, 30vw" />
             <Photo src={img.closetWood} alt="Large walk-in closet with wood floors and neatly arranged clothing" w={600} h={600} className="intro__p2" sizes="(max-width: 900px) 45vw, 22vw" />
           </Reveal>
         </div>
