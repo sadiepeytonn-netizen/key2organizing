@@ -1,0 +1,25 @@
+// Stock photos (Unsplash license: free to use, no attribution required), served from
+// Unsplash's image CDN at the size each spot needs. Swap any of these for Vicki's own
+// before-and-after photos when she sends them.
+const u = id => (w = 1200, h) =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&q=72&w=${w}${h ? `&h=${h}` : ''}`
+
+export const img = {
+  homeExterior: u('photo-1613977257592-4871e5fcd7c4'),
+  homeMountain: u('photo-1767634854859-db8255389e64'),
+  livingFireplace: u('photo-1598928506311-c55ded91a20c'),
+  livingBright: u('photo-1600210491892-03d54c0aaf87'),
+  livingWindow: u('photo-1583847268964-b28dc8f51f92'),
+  kitchenIsland: u('photo-1638886043487-72d203fa66b6'),
+  kitchenMarble: u('photo-1683629357963-adf2b1fa9ad9'),
+  pantryWhite: u('photo-1668911491507-be365acf69ee'),
+  pantryJars: u('photo-1645567454567-901dc409551b'),
+  closetMirror: u('photo-1672137233327-37b0c1049e77'),
+  closetWood: u('photo-1640357154220-9775b0f31dec'),
+  bedroomChandelier: u('photo-1616594039964-ae9021a400a0'),
+  bedroomTufted: u('photo-1505693416388-ac5ce068fe85'),
+  officeGreen: u('photo-1600494603989-9650cf6ddd3d'),
+  officeShelf: u('photo-1697807665472-908cfe732b8e'),
+  movingBoxes: u('photo-1758523670991-ee93bc48d81d'),
+  movingCouple: u('photo-1758523671893-0ba21cf4260f'),
+}

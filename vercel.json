@@ -1,0 +1,29 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/images/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+    ] }
+  ],
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/book-online", "destination": "/services", "permanent": true },
+    { "source": "/about-4", "destination": "/about", "permanent": true },
+    { "source": "/gallery", "destination": "/services", "permanent": false },
+    { "source": "/service-page/kitchen-pantry", "destination": "/services/kitchen-pantry", "permanent": true },
+    { "source": "/service-page/closet-organizing", "destination": "/services/closet-organizing", "permanent": true },
+    { "source": "/service-page/whole-home-organizing", "destination": "/services/whole-home-organizing", "permanent": true },
+    { "source": "/service-page/home-office-1", "destination": "/services/home-office", "permanent": true },
+    { "source": "/service-page/bedrooms", "destination": "/services/bedrooms", "permanent": true },
+    { "source": "/service-page/packing-unpacking", "destination": "/services/unpacking-setup", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/questions", "destination": "https://reviewsend-server-production.up.railway.app/site/6ed99d8b-976a-4fdf-9dd9-1acc82fe01b7/faq" },
+    { "source": "/questions/", "destination": "https://reviewsend-server-production.up.railway.app/site/6ed99d8b-976a-4fdf-9dd9-1acc82fe01b7/faq" },
+    { "source": "/reviews.json", "destination": "https://reviewsend-server-production.up.railway.app/site/6ed99d8b-976a-4fdf-9dd9-1acc82fe01b7/reviews.json" }
+  ]
+}
