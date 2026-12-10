@@ -9,6 +9,8 @@ const local = name => (w = 1200) => `/images/${name}-${w <= 800 ? 800 : 1600}.we
 
 export const img = {
   farmhouseKitchen: local('farmhouse-kitchen'),
+  greenCloset: local('green-closet'),
+  livingRoomWindows: local('living-room-windows'),
   homeExterior: u('photo-1613977257592-4871e5fcd7c4'),
   homeMountain: u('photo-1767634854859-db8255389e64'),
   livingFireplace: u('photo-1598928506311-c55ded91a20c'),
