@@ -11,6 +11,7 @@ export const img = {
   farmhouseKitchen: local('farmhouse-kitchen'),
   greenCloset: local('green-closet'),
   walkInPantry: local('walk-in-pantry'),
+  navyOffice: local('navy-home-office'),
   livingRoomWindows: local('living-room-windows'),
   homeExterior: u('photo-1613977257592-4871e5fcd7c4'),
   homeMountain: u('photo-1767634854859-db8255389e64'),
