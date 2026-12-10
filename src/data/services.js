@@ -86,7 +86,7 @@ export const services = [
     name: 'Home Office',
     icon: 'office',
     image: img.navyOffice,
-    alt: 'Organized home office with navy walls, a walnut desk, brass lamp, framed world map and plants',
+    alt: 'Tidy home office with navy walls, a walnut desk, leather chair, built-in bookshelves and a framed map',
     gallery: [img.officeGreen, img.officeShelf],
     package: 'Home Office Package',
     packageHours: 'Typical package: 12 hours',
