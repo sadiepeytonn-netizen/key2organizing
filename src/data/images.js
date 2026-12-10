@@ -17,6 +17,8 @@ export const img = {
   closetMirror: u('photo-1672137233327-37b0c1049e77'),
   closetWood: u('photo-1640357154220-9775b0f31dec'),
   bedroomChandelier: u('photo-1616594039964-ae9021a400a0'),
+  kidsBedroom: u('photo-1723359724788-677dca927b8d'),
+  kidsBedroomPink: u('photo-1697162103256-dad37889d979'),
   bedroomTufted: u('photo-1505693416388-ac5ce068fe85'),
   officeGreen: u('photo-1600494603989-9650cf6ddd3d'),
   officeShelf: u('photo-1697807665472-908cfe732b8e'),
