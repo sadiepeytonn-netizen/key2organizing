@@ -4,7 +4,11 @@
 const u = id => (w = 1200, h) =>
   `https://images.unsplash.com/${id}?auto=format&fit=crop&q=72&w=${w}${h ? `&h=${h}` : ''}`
 
+// Photos stored with the site (supplied for Vicki's site).
+const local = name => (w = 1200) => `/images/${name}-${w <= 800 ? 800 : 1600}.webp`
+
 export const img = {
+  farmhouseKitchen: local('farmhouse-kitchen'),
   homeExterior: u('photo-1613977257592-4871e5fcd7c4'),
   homeMountain: u('photo-1767634854859-db8255389e64'),
   livingFireplace: u('photo-1598928506311-c55ded91a20c'),

@@ -82,7 +82,7 @@ export function getMeta(path) {
       webPage(p, title, description),
       {
         '@type': 'Service', '@id': `${SITE_URL}${p}#service`, name: s.name, serviceType: s.name, description: s.lead,
-        provider: { '@id': BIZ_ID }, url: SITE_URL + p, image: s.image(1200, 800),
+        provider: { '@id': BIZ_ID }, url: SITE_URL + p, image: (u => u.startsWith('/') ? SITE_URL + u : u)(s.image(1200, 800)),
         areaServed: areas.map(a => ({ '@type': 'City', name: `${a.name}, ${a.state}` })),
         offers: { '@type': 'Offer', description: `${s.package}. ${s.packageHours}. Priced by the project.` },
       },
