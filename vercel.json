@@ -22,8 +22,8 @@
     { "source": "/service-page/packing-unpacking", "destination": "/services/unpacking-setup", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/questions", "destination": "https://reviewsend-server-production.up.railway.app/site/6ed99d8b-976a-4fdf-9dd9-1acc82fe01b7/faq" },
-    { "source": "/questions/", "destination": "https://reviewsend-server-production.up.railway.app/site/6ed99d8b-976a-4fdf-9dd9-1acc82fe01b7/faq" },
+    { "source": "/questions", "destination": "/api/questions" },
+    { "source": "/questions/", "destination": "/api/questions" },
     { "source": "/reviews.json", "destination": "https://reviewsend-server-production.up.railway.app/site/6ed99d8b-976a-4fdf-9dd9-1acc82fe01b7/reviews.json" }
   ]
 }
