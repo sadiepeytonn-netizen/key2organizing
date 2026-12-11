@@ -2,7 +2,7 @@
 // Unsplash's image CDN at the size each spot needs. Swap any of these for Vicki's own
 // before-and-after photos when she sends them.
 const u = id => (w = 1200, h) =>
-  `https://images.unsplash.com/${id}?auto=format&fit=crop&q=72&w=${w}${h ? `&h=${h}` : ''}`
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&q=${w >= 2000 ? 82 : 72}&w=${w}${h ? `&h=${h}` : ''}`
 
 // Photos stored with the site (supplied for Vicki's site).
 const local = name => (w = 1200) => `/images/${name}-${w <= 800 ? 800 : 1600}.webp`
@@ -10,6 +10,7 @@ const local = name => (w = 1200) => `/images/${name}-${w <= 800 ? 800 : 1600}.we
 export const img = {
   farmhouseKitchen: local('farmhouse-kitchen'),
   greenCloset: local('green-closet'),
+  burgundyCloset: local('burgundy-closet'),
   walkInPantry: local('walk-in-pantry'),
   navyOffice: local('navy-library-office'),
   livingRoomWindows: local('living-room-windows'),
@@ -24,6 +25,8 @@ export const img = {
   kitchenFarmBlue: u('photo-1766590119649-ccc1026f20aa'),
   kitchenBlueSink: u('photo-1755272853203-1469840c4c60'),
   livingWoodWindows: u('photo-1774199679021-db3b421867c3'),
+  guestBedroom: u('photo-1621215052063-6ed29c948b31'),
+  kitchenDrawer: u('photo-1678108429557-546cf9a84c35'),
   kidsBright: u('photo-1505692795793-20f543407193'),
   kidsCanopy: u('photo-1763478958800-3a2a6321f645'),
   kitchenMarble: u('photo-1683629357963-adf2b1fa9ad9'),

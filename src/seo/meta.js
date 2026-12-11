@@ -1,4 +1,4 @@
-import { SITE_URL, business, areas, areaBySlug } from '../data/business.js'
+import { SITE_URL, business, areas, areaBySlug, neighborhoods } from '../data/business.js'
 import { services, serviceBySlug } from '../data/services.js'
 import { reviews } from '../data/reviews.js'
 import { generalFaqs } from '../data/content.js'
@@ -25,12 +25,15 @@ const localBusiness = (withReviews = false) => ({
   image: [OG_IMAGE, `${SITE_URL}/images/vicki-taylor-portrait.webp`],
   description: 'Professional home organizer in Durango, Colorado. Vicki Taylor organizes kitchens and pantries, closets, bedrooms, home offices and whole homes, and unpacks and sets up new homes after a move. Judgment-free, priced by the project, with a free phone consultation.',
   slogan: business.tagline,
-  telephone: '+1-970-903-3249',
+  telephone: '+1-970-335-9270',
   priceRange: '$$',
   founder: { '@type': 'Person', name: business.owner, jobTitle: business.ownerTitle },
   address: { '@type': 'PostalAddress', addressLocality: business.city, addressRegion: business.region, postalCode: business.zip, addressCountry: 'US' },
   geo: { '@type': 'GeoCoordinates', latitude: business.geo.lat, longitude: business.geo.lng },
-  areaServed: areas.map(a => ({ '@type': 'City', name: `${a.name}, ${a.state === 'CO' ? 'Colorado' : 'New Mexico'}` })),
+  areaServed: [
+    ...areas.map(a => ({ '@type': 'City', name: `${a.name}, ${a.state === 'CO' ? 'Colorado' : 'New Mexico'}` })),
+    ...neighborhoods.map(n => ({ '@type': 'Place', name: `${n}, Durango, Colorado` })),
+  ],
   openingHoursSpecification: business.hours.map(h => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
   aggregateRating: { '@type': 'AggregateRating', ratingValue: business.googleRating, reviewCount: business.googleReviewCount, bestRating: 5 },
   ...(withReviews ? {
@@ -104,7 +107,7 @@ export function getMeta(path) {
   switch (p) {
     case '/':
       title = 'Key 2 Organizing | Professional Home Organizer in Durango, CO'
-      description = 'Vicki Taylor organizes kitchens, pantries, closets, home offices and whole homes in Durango, CO, and unpacks new homes in as little as a day. 5.0★ on Google. Free consultation: (970) 903-3249.'
+      description = 'Vicki Taylor organizes kitchens, pantries, closets, home offices and whole homes in Durango, CO, and unpacks new homes in as little as a day. 5.0★ on Google. Free consultation: (970) 335-9270.'
       schema = graph(localBusiness(true), website(), webPage(p, title, description), faqPage(generalFaqs.slice(0, 6)))
       break
     case '/services':
@@ -126,7 +129,7 @@ export function getMeta(path) {
       break
     case '/service-areas':
       title = 'Service Areas: Durango, Pagosa Springs, Farmington & More' + brand
-      description = 'Key 2 Organizing serves Durango, Bayfield, Ignacio and Pagosa Springs, CO, and Farmington, Aztec, Kirtland and Bloomfield, NM. First 60 minutes of travel included.'
+      description = 'Key 2 Organizing serves Durango (including South Dalton Ranch and the Glacier Club), Bayfield, Ignacio and Pagosa Springs, CO, and Farmington, Aztec, Kirtland and Bloomfield, NM. First 60 minutes of travel included.'
       schema = graph(webPage(p, title, description, 'CollectionPage'), breadcrumbs([['Home', '/'], ['Service Areas', p]]))
       break
     case '/faq':
@@ -136,7 +139,7 @@ export function getMeta(path) {
       break
     case '/contact':
       title = 'Book a Free Consultation' + brand
-      description = 'Book a free phone consultation with Vicki Taylor, professional organizer in Durango, CO. Call or text (970) 903-3249, Mon–Fri 9–5.'
+      description = 'Book a free phone consultation with Vicki Taylor, professional organizer in Durango, CO. Call or text (970) 335-9270, Mon–Fri 9–5.'
       schema = graph(webPage(p, title, description, 'ContactPage'), localBusiness(), breadcrumbs([['Home', '/'], ['Contact', p]]))
       break
     default:

@@ -16,7 +16,7 @@ export const generalFaqs = [
   ['Is organizing confidential?', 'Yes. Your privacy is extremely important, and every situation is handled respectfully and confidentially.'],
   ['What areas of the home do you organize?', 'Kitchens, pantries, closets, bedrooms, bathrooms, craft rooms, game rooms, playrooms, storage spaces and home offices, as well as whole homes.'],
   ['What are the benefits of getting organized?', 'Less stress, saved time, more energy and productivity, and better sleep.'],
-  ['What areas do you serve?', `Durango, CO and the surrounding area, including Bayfield, Ignacio and Pagosa Springs, CO, and Farmington and Aztec, NM. ${business.travelNote}`],
+  ['What areas do you serve?', `Durango, CO, including South Dalton Ranch and the Glacier Club, and the surrounding area, including Bayfield, Ignacio and Pagosa Springs, CO, and Farmington and Aztec, NM. ${business.travelNote}`],
 ]
 
 export const steps = [

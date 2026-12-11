@@ -41,6 +41,8 @@ export default function Footer() {
             <li><a href={business.googleMapsUrl} target="_blank" rel="noopener">Find us on Google</a></li>
             <li><a href={business.googleWriteReviewUrl} target="_blank" rel="noopener">Leave a Google review</a></li>
           </ul>
+          <img className="footer__badge" src="/images/iapo-member-badge.webp" width="360" height="360" loading="lazy"
+            alt="International Association of Professional Organizers (IAPO) member seal" />
         </div>
       </div>
       <div className="container footer__bottom">

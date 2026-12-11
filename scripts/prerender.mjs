@@ -7,7 +7,7 @@ import { pathToFileURL } from 'node:url'
 
 const dist = path.resolve('dist')
 const ssr = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href)
-const { render, headTags, staticRoutes, SITE_URL, business, areas, moreTowns, services, generalFaqs, reviews } = ssr
+const { render, headTags, staticRoutes, SITE_URL, business, areas, moreTowns, neighborhoods, services, generalFaqs, reviews } = ssr
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
 const today = new Date().toISOString().slice(0, 10)
 
@@ -60,7 +60,7 @@ const llms = `# ${business.name}
 - Phone (call or text): ${business.phone}
 - Hours: ${business.hoursText}
 - Location: ${business.city}, ${business.region} ${business.zip}
-- Service area: ${areas.map(a => `${a.name}, ${a.state}`).join('; ')}; also ${moreTowns.join('; ')}
+- Service area: ${areas.map(a => `${a.name}, ${a.state}`).join('; ')}; Durango neighborhoods ${neighborhoods.join(' and ')}; also ${moreTowns.join('; ')}
 - Pricing: by the project. ${business.consultNote}
 - Travel: ${business.travelNote}
 - Google Business Profile: ${business.googleMapsUrl}

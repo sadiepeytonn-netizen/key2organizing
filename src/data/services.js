@@ -5,18 +5,19 @@ import { img } from './images.js'
 export const services = [
   {
     slug: 'kitchen-pantry',
+    review: { name: 'Heather Hooten' },
     name: 'Kitchen & Pantry',
     icon: 'kitchen',
     image: img.farmhouseKitchen,
     alt: 'Sunlit farmhouse kitchen with blue-gray cabinets, wood beams, a marble island, lemons and white hydrangeas',
-    gallery: [img.walkInPantry, img.kitchenFarmBlue],
+    gallery: [img.walkInPantry, img.kitchenDrawer],
     package: 'Kitchen & Pantry Makeover',
     packageHours: 'Standard package: 12 hours',
     typical: [['Kitchen', '6–12 hours'], ['Pantry only', '2–6 hours']],
     short: 'Cabinets, drawers and pantry shelves set up around the way you cook, so everything has a home.',
     lead: 'The kitchen is the busiest room in the house. Vicki sets up your cabinets, drawers, counters and pantry around the way you actually cook and shop, so you can find what you need and put it back without thinking about it.',
     body: [
-      'We start by clearing out what you no longer use, then group like with like and give every category a home that makes sense for your routine. Everyday dishes go near the dishwasher, the coffee things live together, and the items you reach for most sit at eye level.',
+      'We start by clearing out what you no longer use, then group like with like and give every category a home that makes sense for your routine. Everyday dishes go near the dishwasher, the coffee station has its own spot, and the items you reach for most sit at eye level.',
       'In the pantry, clear categories and good visibility do the heavy lifting. Vicki uses the baskets and containers you already have first, and if you want new ones, she recommends products that fit your style and your budget.',
     ],
     includes: ['Sorting and clearing out excess, with you deciding what stays', 'Grouping like items into easy categories', 'Cabinet, drawer and counter layout planned around your habits', 'Pantry zones with your most-used items at eye level', 'Labels where they help', 'Simple tips to keep it that way'],
@@ -31,11 +32,12 @@ export const services = [
   },
   {
     slug: 'closet-organizing',
+    review: { name: 'Anitra Jackson' },
     name: 'Closet Organizing',
     icon: 'closet',
-    image: img.greenCloset,
-    alt: 'Organized sage green closet system with brass rods, labeled boxes, folded towels and neatly hung cream clothing',
-    gallery: [img.closetMirror, img.closetWood],
+    image: img.burgundyCloset,
+    alt: 'Luxurious burgundy closet with brass rods, color-sorted clothing, folded stacks and rows of shoes',
+    gallery: [img.greenCloset, img.closetMirror],
     package: 'Walk-In Closet Refresh',
     packageHours: 'Typical package: 10 hours',
     typical: [['Closet', '3–15 hours']],
@@ -57,6 +59,7 @@ export const services = [
   },
   {
     slug: 'whole-home-organizing',
+    review: { name: 'Nancy Bay' },
     name: 'Whole Home Organizing',
     icon: 'home',
     image: img.livingRoomWindows,
@@ -83,6 +86,7 @@ export const services = [
   },
   {
     slug: 'home-office',
+    review: { name: 'Rachel Killinen' },
     name: 'Home Office',
     icon: 'office',
     image: img.navyOffice,
@@ -95,7 +99,7 @@ export const services = [
     lead: 'Vicki spent 25 years as a bookkeeper, so she knows paperwork. She turns a home office that has become the catch-all for the house into a focused space where you can find every file.',
     body: [
       'We sort the piles together, set up a simple filing system that matches how you work, and arrange your desk so the things you use every day are within reach. Vicki can help you decide which financial records to keep and which can be shredded.',
-      'Remote workers, business owners, freelancers and entrepreneurs get systems for paper, receipts and inventory that actually fit their work.',
+      'Remote workers, business owners, freelancers and entrepreneurs gain systems for paper, receipts and inventory that actually fit their work.',
     ],
     includes: ['Sorting paper piles with you', 'A simple filing system that fits how you work', 'Guidance on which records to keep and which to shred', 'Desk layout for focus', 'Systems for receipts, supplies and inventory'],
     goodFor: ['Your office has become the catch-all room', 'You can’t find important papers when you need them', 'You run a business from home', 'Paperwork makes you anxious'],
@@ -109,11 +113,16 @@ export const services = [
   },
   {
     slug: 'bedrooms',
+    review: {
+      name: 'Joshua Wilkerson',
+      // Shortened with Vicki's OK; only cut with "…", never reworded.
+      text: 'My room was so cluttered and it wasn\'t arranged good for space. … My closet, you couldn\'t even walk in and it was getting super annoying. Now I have way more space … My room is arranged to where I can see the things I need so easily and my setup is just so much better in every way … Vikki was also very respectful of anything fragile or anything I said to be weary of. So all in all I am very grateful for the help and all the tips and now I can keep my room clean.',
+    },
     name: 'Bedrooms',
     icon: 'bed',
     image: img.kidsBright,
     alt: 'Bright white child’s bedroom with a pastel pink and teal accent stripe, white headboard and colorful pillows',
-    gallery: [img.kidsCanopy, img.kidsBedroom],
+    gallery: [img.guestBedroom, img.bedroomTufted],
     package: 'Transforming your bedroom into a restful, stress-free zone',
     packageHours: 'Most bedrooms: 4–10 hours',
     typical: [['Bedroom', '4–10 hours']],
@@ -135,6 +144,7 @@ export const services = [
   },
   {
     slug: 'unpacking-setup',
+    review: { name: 'Janelle Bilyeu' },
     name: 'Unpacking & Setup',
     icon: 'box',
     image: img.walkInPantry,

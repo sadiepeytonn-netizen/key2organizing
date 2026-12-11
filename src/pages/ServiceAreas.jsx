@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import PageHero from './PageHero.jsx'
-import { areas, moreTowns, business } from '../data/business.js'
+import { areas, moreTowns, neighborhoods, business } from '../data/business.js'
 import { img } from '../data/images.js'
 import { CtaBand } from '../components/sections.jsx'
 import { Reveal, Icon } from '../components/ui.jsx'
@@ -29,7 +29,7 @@ export default function ServiceAreas() {
           </div>
           <div className="narrow center mt-lg">
             <h2 className="section__title">Also serving</h2>
-            <p className="lead">{moreTowns.join(' · ')}</p>
+            <p className="lead">{[...neighborhoods.map(n => `${n} (Durango)`), ...moreTowns].join(' · ')}</p>
             <p>Not sure if you’re in the area? Call <a href={business.phoneHref}>{business.phone}</a> and ask.</p>
           </div>
         </div>

@@ -14,7 +14,7 @@ export default function FaqPage() {
           <Faq items={generalFaqs} title="" open={2} />
           <div className="more-q">
             <h2>Still have questions?</h2>
-            <p>Find more answers on <a href="/questions">More questions answered</a>, or call or text Vicki at <a href="tel:+19709033249">(970) 903-3249</a>.</p>
+            <p>Find more answers on <a href="/questions">More questions answered</a>, or call or text Vicki at <a href="tel:+19703359270">(970) 335-9270</a>.</p>
           </div>
         </div>
       </section>

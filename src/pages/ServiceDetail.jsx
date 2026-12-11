@@ -19,7 +19,10 @@ export default function ServiceDetail() {
   const s = serviceBySlug[slug]
   const { reviews } = useGoogleReviews()
   if (!s) return <NotFound />
-  const quote = reviews.find(r => keywords[slug]?.test(r.text) && r.text.length < 900) || reviews[0]
+  // Each service shows a chosen review (Vicki's picks); falls back to a matching one.
+  const pinned = s.review && reviews.find(r => r.name === s.review.name)
+  const quote = pinned ? { ...pinned, text: s.review.text || pinned.text }
+    : reviews.find(r => keywords[slug]?.test(r.text) && r.text.length < 900) || reviews[0]
   const others = services.filter(x => x.slug !== slug)
 
   return (

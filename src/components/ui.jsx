@@ -40,7 +40,7 @@ export function Reveal({ as: Tag = 'div', className = '', delay = 0, children, .
 
 /* ---------- Unsplash photo with responsive sizes ---------- */
 export function Photo({ src, alt, w = 1200, h, sizes = '(max-width: 900px) 100vw, 50vw', className = '', eager = false }) {
-  const widths = [480, 800, 1200, 1600].filter(x => x <= Math.max(w, 800))
+  const widths = [480, 800, 1200, 1600, 2000, 2600].filter(x => x <= Math.max(w, 800))
   const ratio = h ? h / w : null
   return (
     <img className={className} alt={alt} src={src(w, h)} loading={eager ? 'eager' : 'lazy'} decoding="async"

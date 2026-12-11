@@ -12,9 +12,9 @@ export const business = {
   owner: 'Vicki Taylor',
   ownerTitle: 'Professional Home Organizer',
   tagline: 'Organize. Simplify. Thrive.',
-  phone: '(970) 903-3249',
-  phoneHref: 'tel:+19709033249',
-  smsHref: 'sms:+19709033249',
+  phone: '(970) 335-9270',
+  phoneHref: 'tel:+19703359270',
+  smsHref: 'sms:+19703359270',
   city: 'Durango',
   region: 'CO',
   zip: '81301',
@@ -26,13 +26,13 @@ export const business = {
   googleMapsUrl: 'https://maps.google.com/maps?cid=1919519662089407698',
   googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJhQoU3Iqc54wR0ow3bvaAoxo',
   travelNote: 'The first 60 minutes of travel each way are included. Homes more than 60 minutes from Durango have a travel fee of $40 per hour.',
-  consultNote: 'Start with a free phone consultation. The one-hour in-home consultation is $50, and that $50 comes off your final project payment when you go ahead.',
+  consultNote: 'Start with a free phone consultation. The one-hour in-home consultation is $50, and that $50 comes off your final project payment if you hire Vicki for the project.',
 }
 
 // Towns from her Google Business Profile service area.
 export const areas = [
   { slug: 'durango-co', name: 'Durango', state: 'CO', county: 'La Plata County', home: true,
-    blurb: 'Home base. Vicki lives and works in Durango, from downtown and the Animas Valley to Edgemont, Durango West and the Florida Mesa.' },
+    blurb: 'Home base. Vicki lives and works in Durango, from downtown and the Animas Valley to South Dalton Ranch, the Glacier Club, Edgemont, Durango West and the Florida Mesa.' },
   { slug: 'bayfield-co', name: 'Bayfield', state: 'CO', county: 'La Plata County',
     blurb: 'A short drive east of Durango, so there is no travel fee for Bayfield, Gem Village or the homes around Vallecito.' },
   { slug: 'ignacio-co', name: 'Ignacio', state: 'CO', county: 'La Plata County',
@@ -44,5 +44,6 @@ export const areas = [
   { slug: 'aztec-nm', name: 'Aztec', state: 'NM', county: 'San Juan County',
     blurb: 'South of the state line on Highway 550, with Cedar Hill, La Boca and Spencerville nearby.' },
 ]
+export const neighborhoods = ['South Dalton Ranch', 'Glacier Club']
 export const moreTowns = ['Kirtland, NM', 'Bloomfield, NM', 'Flora Vista, NM', 'Cedar Hill, NM', 'La Boca, CO', 'Spencerville, NM']
 export const areaBySlug = Object.fromEntries(areas.map(a => [a.slug, a]))

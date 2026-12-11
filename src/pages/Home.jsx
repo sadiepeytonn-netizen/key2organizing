@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="hero__bg">
-          <Photo src={img.kitchenMarble} alt="Bright, beautifully organized white kitchen with marble counters and a large island" w={2000} h={900} sizes="100vw" eager />
+          <Photo src={img.kitchenMarble} alt="Bright, beautifully organized white kitchen with marble counters and a large island" w={2600} h={1170} sizes="100vw" eager />
         </div>
         <div className="container hero__inner">
           <div className="hero__copy">
