@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import { business } from '../data/business.js'
 import { Icon } from './ui.jsx'
+import { sendLead } from '../lib/sendLead.js'
 
-// DEMO MODE: nothing is sent yet. Before launch, set FORM_ENDPOINT (e.g. FormSubmit to
-// Vicki's email, or the ReviewSend lead endpoint) once she approves where leads should go.
-const FORM_ENDPOINT = ''
+// Live: requests are emailed to Vicki through the ReviewSend lead service.
+const FORM_ENDPOINT = 'reviewsend'
 
 // Same choices as the form on her current Contact page.
 const areasToOrganize = ['Full Home Organizing', 'Kitchen', 'Pantry', 'Master Bedroom', 'Child’s Bedroom', 'Spare Bedroom', 'Arts/Crafts Room', 'Home Office', 'Closet', 'Unpacking & Setup', 'Other']
@@ -21,15 +21,8 @@ export default function ContactForm({ compact = false, source = 'Contact page' }
     const data = Object.fromEntries(fd.entries())
     data.areas = fd.getAll('areas').join(', ')
     try {
-      if (FORM_ENDPOINT) {
-        const res = await fetch(FORM_ENDPOINT, {
-          method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ ...data, _subject: `New consultation request (${source})`, 'Lead source': source }),
-        })
-        if (!res.ok) throw new Error('send failed')
-      } else {
-        await new Promise(r => setTimeout(r, 500))
-      }
+      delete data._honey
+      await sendLead('key2organizing', data, { subject: 'New consultation request', source })
       setStatus('sent'); form.reset()
       try { sessionStorage.setItem('k2o_lead', '1') } catch {}
     } catch {
